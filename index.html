@@ -539,6 +539,7 @@ flex-wrap:wrap;
 <option value="sab-black">SAB-BLACK</option>
 <option value="bronze">BRONZE</option>
 <option value="silver">SILVER</option>
+<option value="mia">MIA</option>
 </select>
         </div>
 
@@ -1012,7 +1013,7 @@ pink:"ChatGPT Image 4. Juli 2026, 22_27_11.png",
 bw:"b&w.png",
 "sab-black":"bg-sab-black.png",
 bronze:"bronze.png",
-silver:"silver.png"
+silver:"silver.png",mia:"Downloadmarestella.png"
 };
 document.body.style.background='url("'+map[this.value]+'") center center / cover no-repeat fixed';
 });
@@ -1021,7 +1022,7 @@ document.body.style.background='url("'+map[this.value]+'") center center / cover
 const themeColors={
 "default":"#3399ff","sab-blue":"#3399ff","green":"#2ecc71","sab-green":"#2ecc71",
 "red":"#e53935","sab-red":"#e53935","pink":"#ff4fa3","bw":"#555555",
-"sab-black":"#222222","bronze":"#b87333","silver":"#9e9e9e"
+"sab-black":"#222222","bronze":"#b87333","silver":"#9e9e9e","mia":"#a020f0"
 };
 document.getElementById("themeSelect").addEventListener("change",function(){
  const c=themeColors[this.value]||"#3399ff";
